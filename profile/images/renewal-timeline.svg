@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" role="img" aria-label="搬瓦工续费：从出账单到暂停" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<rect x="0" y="0" width="800" height="320" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="700" fill="#1f2328">搬瓦工续费：从出账单到暂停</text>
+<rect x="24" y="62" width="240" height="140" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="24" y="62" width="6" height="140" rx="3" fill="#0969da"/>
+<text x="42" y="92" font-size="14" font-weight="700" fill="#0969da">续费日前 7 天</text>
+<text x="42" y="120" font-size="17" font-weight="700" fill="#1f2328">出续费账单</text>
+<text x="42" y="150" font-size="14" fill="#59636e">发邮件通知</text>
+<text x="42" y="174" font-size="14" fill="#59636e">账户有余额自动抵</text>
+<path d="M266 132 H272" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M278 132 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="280" y="62" width="240" height="140" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="280" y="62" width="6" height="140" rx="3" fill="#1a7f37"/>
+<text x="298" y="92" font-size="14" font-weight="700" fill="#1a7f37">账单出来 7 天内</text>
+<text x="298" y="120" font-size="17" font-weight="700" fill="#1f2328">自己去付</text>
+<text x="298" y="150" font-size="14" fill="#59636e">客户区 Billing 打开账单</text>
+<text x="298" y="174" font-size="14" fill="#59636e">状态变 Paid 才算续上</text>
+<path d="M522 132 H528" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M534 132 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="536" y="62" width="240" height="140" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="536" y="62" width="6" height="140" rx="3" fill="#9a6700"/>
+<text x="554" y="92" font-size="14" font-weight="700" fill="#9a6700">超过 7 天没付</text>
+<text x="554" y="120" font-size="17" font-weight="700" fill="#1f2328">服务暂停</text>
+<text x="554" y="150" font-size="14" fill="#59636e">付清后还暂停就发工单</text>
+<text x="554" y="174" font-size="14" fill="#59636e">多久删数据原文没写</text>
+<rect x="24" y="224" width="752" height="72" rx="8" fill="#ffffff" stroke="#cf222e" stroke-width="1.5"/>
+<text x="40" y="254" font-size="15" font-weight="700" fill="#cf222e">续费被关掉（Renewal Invoices 为 OFF）的：</text>
+<text x="40" y="280" font-size="14" fill="#1f2328">不出账单、不发提醒，到续费日当天自动取消，数据全部删除</text>
+</svg>

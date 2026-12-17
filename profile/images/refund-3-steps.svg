@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 364" width="800" height="364" role="img" aria-label="搬瓦工怎么退款：对照条件后三步" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<rect x="0" y="0" width="800" height="364" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="700" fill="#1f2328">搬瓦工怎么退款：对照条件后三步</text>
+<rect x="24" y="62" width="240" height="160" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="40" y="92" font-size="14" font-weight="700" fill="#0969da">第一步</text>
+<text x="40" y="120" font-size="17" font-weight="700" fill="#1f2328">对照 6 个条件</text>
+<text x="40" y="150" font-size="14" fill="#59636e">新订单、30 天内</text>
+<text x="40" y="174" font-size="14" fill="#59636e">当月流量不到 10%</text>
+<text x="40" y="198" font-size="14" fill="#59636e">IP 没上过黑名单等</text>
+<path d="M266 142 H272" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M278 142 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="280" y="62" width="240" height="160" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="296" y="92" font-size="14" font-weight="700" fill="#0969da">第二步</text>
+<text x="296" y="120" font-size="17" font-weight="700" fill="#1f2328">下载要留的数据</text>
+<text x="296" y="150" font-size="14" fill="#59636e">文件、数据库存到自己电脑</text>
+<text x="296" y="174" font-size="14" fill="#59636e">快照和备份会一起删除</text>
+<path d="M522 142 H528" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M534 142 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="536" y="62" width="240" height="160" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="552" y="92" font-size="14" font-weight="700" fill="#0969da">第三步</text>
+<text x="552" y="120" font-size="17" font-weight="700" fill="#1f2328">打开退款地址</text>
+<text x="552" y="150" font-size="14" fill="#59636e">先登录客户区</text>
+<text x="552" y="174" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#59636e">bandwagonhost.com/refund.php</text>
+<rect x="24" y="244" width="752" height="96" rx="8" fill="#ffffff" stroke="#cf222e" stroke-width="1.5"/>
+<text x="40" y="274" font-size="15" font-weight="700" fill="#cf222e">符合条件后的结果（服务条款原文）</text>
+<text x="40" y="300" font-size="14" fill="#1f2328">钱：开户以来付过的全额退回、原路返回；付费换 IP 的钱不退</text>
+<text x="40" y="324" font-size="14" fill="#1f2328">账户：下面所有服务立刻终止，数据、快照、备份立刻删除，不能恢复</text>
+</svg>
